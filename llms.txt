@@ -1,0 +1,16 @@
+# Miladycraft
+
+> Miladycraft is Remilia’s Minecraft Java modpack and official SMP: a proto-metaverse social environment with proximity voicechat. Canonical site: https://miladycraft.net/
+
+## Docs
+
+- [Homepage](https://miladycraft.net/): Project landing page
+- [White paper](https://miladycraft.net/miladyminecraft.pdf): Miladycraft PDF
+
+## Optional
+
+- [Download (Miladycraft 1.6 ALPHA)](https://www.remilia.net/downloads/Miladycraft_1.6_ALPHA.zip): Current pack zip
+- [Milady Maker](https://miladymaker.net/): Related project
+- [Remilia](https://remilia.org/): Related project
+- [Discord](https://discord.gg/milady): Community
+- [Twitter / X](https://twitter.com/MiladyMaker333): Updates
