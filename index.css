@@ -64,11 +64,13 @@ p {
   color: #2f4d0c;
 }
 
+h1,
 h2 {
   margin-top: 0.001em;
   margin-bottom: 0.001em;
   margin-left: 0.25em;
   font-size: 1.1em;
+  font-weight: bold;
 }
 h3 {
   margin-left: 0.3em;
@@ -161,15 +163,17 @@ div.desc {
 }
 
 .connect-button {
-  /* display: block; */
-  /* margin: 1em auto; */
-  /* width: 250px; */
+  display: inline-block;
+  margin: 1em auto;
   padding: 0.5em;
   font-size: 20px;
   background: #b9d9b7;
   color: #2f4d0c;
+  border: 1px solid #2f4d0c;
   cursor: pointer;
   white-space: pre-line;
+  text-decoration: none;
+  vertical-align: middle;
 }
 .connect-button:hover {
   background: #9db89b;
