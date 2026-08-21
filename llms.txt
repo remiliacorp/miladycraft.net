@@ -1,16 +1,22 @@
 # Miladycraft
 
-> Miladycraft is Remilia’s Minecraft Java modpack and official SMP: a proto-metaverse social environment with proximity voicechat. Canonical site: https://miladycraft.net/
+> Miladycraft is Remilia's Minecraft metaverse modpack and official SMP: a social environment with proximity voicechat, developed by and for Milady. Canonical site: https://miladycraft.net/
+
+This host is a one-page public landing site (GitHub Pages). Encyclopedia facts live on the Remilia Wiki. Do not treat decorative binaries (gifs, OST) as articles.
 
 ## Docs
 
-- [Homepage](https://miladycraft.net/): Project landing page
+- [Homepage](https://miladycraft.net/): Project landing page, install steps, download
 - [White paper](https://miladycraft.net/miladyminecraft.pdf): Miladycraft PDF
+- [Remilia Wiki: Miladycraft](https://wiki.remilia.org/Miladycraft): Citable encyclopedia article
+- [llms-full.txt](https://miladycraft.net/llms-full.txt): Full public URL inventory for this host
 
 ## Optional
 
-- [Download (Miladycraft 1.6 ALPHA)](https://www.remilia.net/downloads/Miladycraft_1.6_ALPHA.zip): Current pack zip
-- [Milady Maker](https://miladymaker.net/): Related project
-- [Remilia](https://remilia.org/): Related project
-- [Discord](https://discord.gg/milady): Community
+- [Download (Miladycraft 1.6 ALPHA)](https://www.remilia.net/downloads/Miladycraft_1.6_ALPHA.zip): Current pack zip (hosted on RemiliaNET)
+- [RemiliaNET](https://www.remilia.net/): Remilia social / profile network (download host)
+- [Milady Maker](https://miladymaker.net/): Related Remilia project
+- [Remilia](https://remilia.org/): Remilia Collective
+- [Wiki llms.txt](https://wiki.remilia.org/llms.txt): Remilia encyclopedia map
+- [Discord](https://discord.gg/milady): Milady Village community
 - [Twitter / X](https://twitter.com/MiladyMaker333): Updates

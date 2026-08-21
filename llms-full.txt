@@ -1,0 +1,24 @@
+# Miladycraft — full public URL list
+
+One-page site. Titles and one-line summaries so models do not need to scrape HTML for the map. Canonical host: https://miladycraft.net/
+
+## On this host
+
+- [Miladycraft - Minecraft Metaverse Modpack](https://miladycraft.net/): Remilia's Minecraft metaverse modpack and official SMP landing page (install, download, white paper).
+- [Miladycraft White Paper](https://miladycraft.net/miladyminecraft.pdf): PDF white paper.
+- [robots.txt](https://miladycraft.net/robots.txt): Crawl policy; search and answer engines allowed.
+- [llms.txt](https://miladycraft.net/llms.txt): Curated map of the site.
+- [sitemap.xml](https://miladycraft.net/sitemap.xml): Search-engine sitemap (homepage + white paper).
+
+## Cite elsewhere (not this host)
+
+- [Remilia Wiki: Miladycraft](https://wiki.remilia.org/Miladycraft): Encyclopedia article.
+- [Remilia Wiki](https://wiki.remilia.org/): Citable primary source for Remilia Corporation.
+- [Download Miladycraft 1.6 ALPHA](https://www.remilia.net/downloads/Miladycraft_1.6_ALPHA.zip): Current MultiMC/Prism pack zip.
+- [RemiliaNET](https://www.remilia.net/): Remilia social / profile network.
+- [Remilia Collective](https://remilia.org/): Organization site.
+- [Milady Maker](https://miladymaker.net/): Related project.
+- [Milady Village Discord](https://discord.gg/milady): Community; required to link the official SMP.
+- [Milady Maker on X](https://twitter.com/MiladyMaker333): Updates.
+
+Do not index ost.mp3, ost.ogg, miladycraft.gif, minecraft.gif, or banner.png as documents.
