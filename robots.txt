@@ -1,26 +1,20 @@
 # https://miladycraft.net/ — public landing page. Search and answer engines are welcome.
 User-agent: *
 Allow: /
-Disallow: /docs
 
 User-agent: GPTBot
 Allow: /
-Disallow: /docs
 
 User-agent: ClaudeBot
 Allow: /
-Disallow: /docs
 
 User-agent: PerplexityBot
 Allow: /
-Disallow: /docs
 
 User-agent: Google-Extended
 Allow: /
-Disallow: /docs
 
 User-agent: Applebot-Extended
 Allow: /
-Disallow: /docs
 
 Sitemap: https://miladycraft.net/sitemap.xml
