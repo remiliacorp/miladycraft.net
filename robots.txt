@@ -18,4 +18,3 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://miladycraft.net/sitemap.xml
-Sitemap: https://miladycraft.net/llms.txt
