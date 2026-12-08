@@ -73,7 +73,12 @@
           "description": "Miladycraft is Remilia's Minecraft metaverse modpack and official SMP: a social environment with proximity voicechat, developed by and for Milady.",
           "gamePlatform": "Minecraft Java Edition",
           "applicationCategory": "GameApplication",
-          "downloadUrl": "https://www.remilia.net/downloads/Miladycraft_1.6_ALPHA.zip",
+          "operatingSystem": ["Windows", "macOS", "Linux"],
+          "downloadUrl": [
+            "https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/miladycraft-launcher-windows-x86_64.zip",
+            "https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/Miladycraft-Launcher-macOS.dmg",
+            "https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/Miladycraft-Launcher-Linux-x86_64.AppImage"
+          ],
           "author": { "@id": "https://remilia.org/#organization" },
           "publisher": { "@id": "https://remilia.org/#organization" },
           "sameAs": [
@@ -114,7 +119,26 @@
       <img src="miladycraft.gif" alt="Miladycraft gameplay" />
 
       <div class="centered-text">
-        <a class="connect-button" href="https://github.com/remiliacorporation/miladycraft-launcher/releases/tag/v0.1.2">Download Miladycraft 1.6</a>
+        <p class="download-label">Download Miladycraft 1.6</p>
+        <div class="row download-row">
+          <div class="column">
+            <a class="connect-button" href="https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/miladycraft-launcher-windows-x86_64.zip">Windows</a>
+            <p class="download-note">.zip</p>
+          </div>
+          <div class="column">
+            <a class="connect-button" href="https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/Miladycraft-Launcher-macOS.dmg">OSX</a>
+            <p class="download-note">.dmg</p>
+          </div>
+          <div class="column">
+            <a class="connect-button" href="https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/Miladycraft-Launcher-Linux-x86_64.AppImage">Linux</a>
+            <p class="download-note">AppImage</p>
+          </div>
+        </div>
+        <p class="download-note">
+          <a href="https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/Miladycraft-Launcher-Linux-arm64.AppImage">Linux ARM64</a>
+          |
+          <a href="https://github.com/remiliacorporation/miladycraft-launcher/releases/latest">All builds</a>
+        </p>
         <hr>
         <p style="text-align:center">
           <a href="miladyminecraft.pdf">Miladycraft White Paper</a>
@@ -129,11 +153,17 @@
         <h2>Installation instructions:</h2>
       </div>
       <p>1. Buy or own a Minecraft Java Edition account.
-      <br>2. Download and install <a href="https://prismlauncher.org/download/">Prism launcher</a> for your respective platform (or any launcher of your choosing that supports MultiMC packs)
-      <br>3. Launch Prism, connect your Microsoft/Minecraft account, hit 'Add Instance' and select "Miladycraft_1.6"
-      <br>4. Join Milady Village Discord at <a href="https://discord.gg/milady">discord.gg/milady</a> so you can link and connect to the official multiplayer server.
-      <br>5. Launch the Miladycraft 1.6 instance and join Miladycraft SMP in Multiplayer! You will be prompted to link with Milady Village Discord upon connecting for the first time.
+      <br>2. Download the launcher for your system, above.
       </p>
+      <ul>
+        <li>Windows: unzip and run miladycraft-launcher.exe.</li>
+        <li>OSX: open the disk image and drag Miladycraft Launcher into Applications. If macOS blocks the first open, use System Settings → Privacy &amp; Security → Open Anyway.</li>
+        <li>Linux: allow the AppImage to execute and run it. ARM machines should use the Linux ARM64 link.</li>
+      </ul>
+      <p>3. Join Milady Village Discord at <a href="https://discord.gg/milady">discord.gg/milady</a> so you can link and connect to the official multiplayer server.
+      <br>4. Launch Miladycraft and join Miladycraft SMP in Multiplayer! You will be prompted to link with Milady Village Discord upon connecting for the first time.
+      </p>
+      <p>Using Prism, MultiMC, or ATLauncher instead? Import <a href="https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/miladycraft.zip">miladycraft.zip</a>.</p>
     </div>
 
     <div class="m_box_red">
