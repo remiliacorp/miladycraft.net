@@ -13,8 +13,10 @@ This host is a one-page public landing site (GitHub Pages). Encyclopedia facts l
 
 ## Optional
 
-- [Download (Miladycraft 1.6 ALPHA)](https://www.remilia.net/downloads/Miladycraft_1.6_ALPHA.zip): Current pack zip (hosted on RemiliaNET)
-- [RemiliaNET](https://www.remilia.net/): Remilia social / profile network (download host)
+- [Download for Windows](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/miladycraft-launcher-windows-x86_64.zip): Miladycraft launcher zip
+- [Download for OSX](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/Miladycraft-Launcher-macOS.dmg): Miladycraft launcher disk image (Apple Silicon and Intel)
+- [Download for Linux](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/Miladycraft-Launcher-Linux-x86_64.AppImage): Miladycraft launcher AppImage (x86_64)
+- [RemiliaNET](https://www.remilia.net/): Remilia social / profile network
 - [Milady Maker](https://miladymaker.net/): Related Remilia project
 - [Remilia](https://remilia.org/): Remilia Collective
 - [Wiki llms.txt](https://wiki.remilia.org/llms.txt): Remilia encyclopedia map

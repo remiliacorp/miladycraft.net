@@ -14,7 +14,10 @@ One-page site. Titles and one-line summaries so models do not need to scrape HTM
 
 - [Remilia Wiki: Miladycraft](https://wiki.remilia.org/Miladycraft): Encyclopedia article.
 - [Remilia Wiki](https://wiki.remilia.org/): Citable primary source for Remilia Corporation.
-- [Download Miladycraft 1.6 ALPHA](https://www.remilia.net/downloads/Miladycraft_1.6_ALPHA.zip): Current MultiMC/Prism pack zip.
+- [Download Miladycraft for Windows](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/miladycraft-launcher-windows-x86_64.zip): Launcher zip. Extract and run miladycraft-launcher.exe.
+- [Download Miladycraft for OSX](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/Miladycraft-Launcher-macOS.dmg): Launcher disk image for Apple Silicon and Intel.
+- [Download Miladycraft for Linux](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/Miladycraft-Launcher-Linux-x86_64.AppImage): Launcher AppImage for x86_64.
+- [Prism / MultiMC pack](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/miladycraft.zip): Optional import zip for Prism, MultiMC, or ATLauncher.
 - [RemiliaNET](https://www.remilia.net/): Remilia social / profile network.
 - [Remilia Collective](https://remilia.org/): Organization site.
 - [Milady Maker](https://miladymaker.net/): Related project.

@@ -149,6 +149,7 @@ div.desc {
   ul {
     margin-right: 1em;
   }
+
 }
 
 .mint-box {
@@ -232,6 +233,41 @@ div.desc {
 
 .centered-text {
   text-align: center;
+}
+
+.download-label {
+  font-weight: bold;
+  margin-bottom: 0.2em;
+  text-align: center;
+}
+
+.download-row {
+  text-align: center;
+  margin: 0;
+}
+
+.download-item {
+  display: inline-block;
+  vertical-align: top;
+  margin: 0 0.35em;
+  text-align: center;
+}
+
+.download-row .connect-button {
+  display: block;
+  margin: 0.15em 0 0.05em;
+  min-width: 5.2em;
+  text-align: center;
+}
+
+.download-ext {
+  display: block;
+  font-size: smaller;
+  margin: 0 0 0.15em;
+}
+
+.download-row + .download-row {
+  margin-bottom: 0.35em;
 }
 
 .mint-your-milady {
