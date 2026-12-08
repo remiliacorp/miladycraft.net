@@ -246,14 +246,28 @@ div.desc {
   margin: 0;
 }
 
+.download-item {
+  display: inline-block;
+  vertical-align: top;
+  margin: 0 0.35em;
+  text-align: center;
+}
+
 .download-row .connect-button {
-  margin: 0.15em 0.3em;
+  display: block;
+  margin: 0.15em 0 0.05em;
   min-width: 5.2em;
   text-align: center;
 }
 
+.download-ext {
+  display: block;
+  font-size: smaller;
+  margin: 0 0 0.15em;
+}
+
 .download-row + .download-row {
-  margin-bottom: 0.45em;
+  margin-bottom: 0.35em;
 }
 
 .mint-your-milady {
