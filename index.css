@@ -150,10 +150,6 @@ div.desc {
     margin-right: 1em;
   }
 
-  .download-row .column {
-    float: none;
-    width: 100%;
-  }
 }
 
 .mint-box {
@@ -241,28 +237,23 @@ div.desc {
 
 .download-label {
   font-weight: bold;
-  margin-bottom: 0.15em;
+  margin-bottom: 0.2em;
   text-align: center;
 }
 
 .download-row {
-  margin: 0.15em 0 0;
-}
-
-.download-row .column {
   text-align: center;
+  margin: 0;
 }
 
 .download-row .connect-button {
-  margin: 0.35em 0.15em 0.1em;
+  margin: 0.15em 0.3em;
   min-width: 5.2em;
   text-align: center;
 }
 
-p.download-note {
-  margin: 0.1em 0.5em 0.55em;
-  font-size: smaller;
-  text-align: center;
+.download-row + .download-row {
+  margin-bottom: 0.45em;
 }
 
 .mint-your-milady {
